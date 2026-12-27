@@ -1,6 +1,8 @@
 # TerraGuard x402 · Terraform HCL, IAM & Cloud-Bill Firewall
 
 [![TerraGuard Audited](https://terraguard.psyverse.fun/badge.svg?scenario=wildcard_iam_public_s3)](https://terraguard.psyverse.fun/report?scenario=wildcard_iam_public_s3)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-terraguard-x402-d4132ef3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-terraguard-x402-d4132ef3)
+
 
 Deterministic sub-5ms Terraform `.tf`/`.tfvars` & AWS/GCP IAM security firewall via Base USDC **x402** (`$0.002–$0.003`), **Streamable HTTP MCP**, zero-network `--stdio` CLI, and a `$19` MIT Self-Hosted Kit.
 
